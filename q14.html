@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#b7c9aa">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="question" data-question-index="13">
+<div class="site">
+  <header class="header">
+    <div class="brand pixel-frame">Elie or Kieran?</div>
+    <div class="progress-wrap">
+      <div class="progress-label"><span id="questionNumber">Question</span><span id="progressCount"></span></div>
+      <div class="progress-track"><div class="progress-bar"></div></div>
+    </div>
+  </header>
+  <div class="main-grid">
+    <main class="quiz-card pixel-frame">
+      <div class="content">
+        <span class="kicker">Player: <span id="playerName"></span></span>
+        <h1 id="questionText" class="question-text">Question loading…</h1>
+        <div class="answers">
+          <button class="answer-btn elie" data-answer="Elie">Elie</button>
+          <button class="answer-btn kieran" data-answer="Kieran">Kieran</button>
+        </div>
+        <p class="small">Click once. The correct answer is revealed before you move to the next page.</p>
+      </div>
+      <div id="sceneMount"></div>
+    </main>
+
+<aside class="sidebar pixel-frame">
+  <h2>Live board</h2>
+  <p class="live-note">Top scores update automatically when Supabase is connected.</p>
+  <div id="miniLeaderboard" class="leaderboard-list"></div>
+</aside>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

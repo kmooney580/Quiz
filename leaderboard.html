@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#b7c9aa">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="leaderboard">
+<div class="site">
+  <header class="header">
+    <div class="brand pixel-frame">Elie or Kieran?</div>
+    <div class="progress-wrap">
+      <div class="progress-label"><span>Finished!</span><span id="progressCount"></span></div>
+      <div class="progress-track"><div class="progress-bar"></div></div>
+    </div>
+  </header>
+  <div class="main-grid">
+    <main class="quiz-card pixel-frame">
+      <div class="content">
+        <span class="kicker">Results</span>
+        <h1>Nice one, <span id="finalName"></span>!</h1>
+        <p class="subtext">You scored <strong id="finalScore"></strong>. Your tie-break guess was <strong id="finalTie">—</strong>. Equal quiz scores are ranked by whoever is closest to the tie-break target.</p>
+        <h2>Full leaderboard</h2>
+        <div id="fullLeaderboard" class="full-board"></div>
+        <p class="small">The ± number is the distance from the tie-break target.</p>
+        <button id="playAgain" class="primary-btn" type="button">Play again</button>
+      </div>
+    </main>
+
+<aside class="sidebar pixel-frame">
+  <h2>Live board</h2>
+  <p class="live-note">Top scores update automatically when Supabase is connected.</p>
+  <div id="miniLeaderboard" class="leaderboard-list"></div>
+</aside>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

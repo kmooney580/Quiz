@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#b7c9aa">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="start">
+<div class="site">
+  <header class="header">
+    <div class="brand pixel-frame">Elie or Kieran?</div>
+  </header>
+  <div class="main-grid">
+    <main class="quiz-card pixel-frame">
+      <div class="content">
+        <span class="kicker">15 questions + tie-break</span>
+        <h1>ELIE<br>OR<br>KIERAN?</h1>
+        <p class="subtext">Enter your name to join the quiz. Every question has only two possible answers. Choose wisely.</p>
+        <form id="nameForm" class="name-form">
+          <label for="nameInput"><strong>Your name</strong></label>
+          <input id="nameInput" class="text-input" maxlength="40" autocomplete="name" placeholder="e.g. Pixel Pete">
+          <div id="nameError" class="error" aria-live="polite"></div>
+          <button class="primary-btn" type="submit">Start quiz →</button>
+        </form>
+      </div>
+      <div class="scene">
+        <div class="character man">
+          <div class="head"></div><div class="hair"></div><div class="beard"></div>
+          <div class="eye left"></div><div class="eye right"></div>
+          <div class="body"></div><div class="leg one"></div><div class="leg two"></div>
+          <div class="name-tag">KIERAN</div>
+        </div>
+        <div class="character woman">
+          <div class="head"></div><div class="hair"></div>
+          <div class="eye left"></div><div class="eye right"></div>
+          <div class="body"></div><div class="leg one"></div><div class="leg two"></div>
+          <div class="name-tag">ELIE</div>
+        </div>
+      </div>
+    </main>
+
+<aside class="sidebar pixel-frame">
+  <h2>Live board</h2>
+  <p class="live-note">Top scores update automatically when Supabase is connected.</p>
+  <div id="miniLeaderboard" class="leaderboard-list"></div>
+</aside>
+
+  </div>
+  <div class="footer">Sage green + pink pixel edition</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
